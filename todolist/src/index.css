@@ -22,3 +22,11 @@
     display: none;
   }
 }
+@media(max-width: 620px){
+  .progress-container-left{
+    display: none;
+  }
+  .progress-container{
+    grid-template-columns: 1fr;
+  }
+}

@@ -8,6 +8,7 @@ export function TodayPage({tasks,setTasks}) {
   const today = dayjs();
   return (
     <div className="today-page">
+      <section className='contain'>
       <div className='top-section'>
         <span className='fw-bold'>Today</span>
         <span className='date'><i className="bi bi-calendar-check"></i>{today.format('dddd,MMMM D')}</span>
@@ -27,6 +28,7 @@ export function TodayPage({tasks,setTasks}) {
         Todays tasks
       </div>
       <Tasks tasks={tasks} setTasks={setTasks} />
+    </section>
     </div>
   )
 }
