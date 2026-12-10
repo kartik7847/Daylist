@@ -1,0 +1,49 @@
+.sidebar{
+  background-color: #F7F3FC;
+  height: 100vh;
+  border-right: 1px solid #E9E1EF;
+  padding: 30px 25px;
+}
+.top-section{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+.logo-container{
+  background-color: #603BB0;
+  padding: 8px;
+  border-radius: 10px;
+}
+.logo{
+  width: 20px;
+  height: 20px;
+}
+.logo-text{
+  color: #2D223B;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.btn{
+  width: 100%;
+  padding: 0 20px;
+  height: 40px;
+  border: none;
+  text-align: left;
+  color: #665A75;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-bottom: 2px;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+.btn:hover{
+  background-color: #F0E7FF;
+}
+.today-task{
+  flex: 1;
+}
