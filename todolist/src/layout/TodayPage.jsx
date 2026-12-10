@@ -1,12 +1,16 @@
 import { Cardboard } from '../assets/svg';
+import { Tasks } from '../components/tasks';
+import { Progress } from '../components/progress';
+import  dayjs  from 'dayjs'
 import './TodayPage.css';
 
-export function TodayPage() {
+export function TodayPage({tasks,setTasks}) {
+  const today = dayjs();
   return (
     <div className="today-page">
       <div className='top-section'>
         <span className='fw-bold'>Today</span>
-        <span className='date'><i className="bi bi-calendar-check"></i>Thursday,December 10</span>
+        <span className='date'><i className="bi bi-calendar-check"></i>{today.format('dddd,MMMM D')}</span>
       </div>
       <div className='progress-section'>
         <div className='motivation-container'>
@@ -18,33 +22,11 @@ export function TodayPage() {
           <Cardboard />
         </div>
       </div>
-      <section className='progress-container'>
-        <div className='progress-container-left'>
-          <span className='check-icon-container'><i className='bi bi-check-circle'></i></span>
-          <div className='daily-progress'>
-            <span className='progress-text'>Daily progress</span>
-            <span className='counter-text'>2 of 5 tasks completed</span>
-          </div>
-        </div>
-        <div className='progress-container-right'>
-          <div className='progress'></div>
-          <div className='progress-percentage'>40%</div>
-        </div>    
-      </section>
+      <Progress tasks={tasks} setTasks={setTasks} />
       <div className='fw-bold fs-2 my-4'>
         Todays tasks
       </div>
-      <section className='add-task-container'>
-        <input placeholder='Add a new task...' className='form-control' />
-        <button className='add-btn'>+ Add task</button>
-      </section>
-      <div className='tasks-container'>
-        <div className='task-row'>
-          <input className='form-check-input' type="checkbox" />
-          <span className='task-title'>Send feedback on the homepage designs</span>
-          <button className='remove'>X</button>
-        </div>
-      </div>
+      <Tasks tasks={tasks} setTasks={setTasks} />
     </div>
   )
 }

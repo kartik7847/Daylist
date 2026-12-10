@@ -1,7 +1,7 @@
 .today-page{
   background-color: #FCFAFE;
-  padding: 20px 40px;
-  height: 100vh;
+  padding: 20px 200px;
+  min-height: 100vh;
   color: #2D223B;
 }
 .today-page .top-section{
@@ -79,10 +79,14 @@
 .progress-container-right{
   display: flex;
   align-items: center;
-  gap: 10px;
 }
 .progress{
   width: 100%;
+  background-color: #F0E7FF;
+}
+.progress-percentage{
+  min-width: 100px;
+  text-align: center;
 }
 .add-task-container{
   border: 1px solid #E9E1EF;
@@ -115,22 +119,28 @@
 .add-btn:active{
   transform: scale(0.95)
 }
+.add-btn:focus{
+  box-shadow: 0 0 4px 0.25rem #E4D5FC;
+}
 .tasks-container{
   margin-top: 20px;
   background-color: white;
   border: 1px solid #E9E1EF;
   border-radius: 10px;
   width: 100%;
+  min-height: 200px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
 }
 .task-row{
   display: flex;
   align-items: center;
   gap: 12px;
   border-bottom: 1px solid #E9E1EF;
-  padding: 10px 20px;
+  padding: 15px 20px;
+}
+.task-row:last-child{
+  border-bottom: none;
 }
 .task-title{
   flex: 1;
@@ -157,8 +167,9 @@
 }
 .form-check-input:checked{
   background-color: #7448C7;
+  border: 1px solid #E9E1EF;
 }
 .form-check-input:focus{
-  border: 1px solid #E9E1EF;
   box-shadow: none;
+  box-shadow: 0 0 4px 0.25rem #E4D5FC;
 }

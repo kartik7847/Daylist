@@ -3,7 +3,7 @@
   flex-direction: column;
   gap: 50px;
   background-color: #F7F3FC;
-  height: 100vh;
+  min-height: 100vh;
   border-right: 1px solid #E9E1EF;
   padding: 30px 25px;
 }
