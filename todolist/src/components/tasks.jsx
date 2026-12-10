@@ -5,9 +5,12 @@ export function Tasks({tasks,setTasks}){
     setTask(e.target.value);
   }
   function addTask(){
-    task.value.trim() !== '' ?
-    setTasks(prev => [...prev,{task: task,status: false ,id: crypto.randomUUID()}])
-    : alert('"Please enter a task before adding!"');
+    const trimmedTask = task.trim();
+    if (trimmedTask === '') {
+      alert('Please enter a task before adding!');
+    } else {
+      setTasks(prev => [...prev,{task: trimmedTask,status: false,id: crypto.randomUUID()}]);
+    }
     setTask('');
   }
   function removeTask(id){
