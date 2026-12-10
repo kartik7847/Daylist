@@ -6,7 +6,7 @@ export function Tasks({tasks,setTasks}){
   }
   function addTask(){
     task.value.trim() !== '' ?
-    setTasks(prev => [...prev,{task: task,status: false ,id: crypto.randomUUID()}]);
+    setTasks(prev => [...prev,{task: task,status: false ,id: crypto.randomUUID()}])
     : alert('"Please enter a task before adding!"');
     setTask('');
   }
