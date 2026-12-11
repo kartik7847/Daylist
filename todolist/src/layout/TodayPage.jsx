@@ -17,7 +17,7 @@ export function TodayPage({tasks,setTasks}) {
         <div className='motivation-container'>
           <div>
             <div className='top-text'><i className='bi bi-star'></i> ONE THING AT A TIME</div>
-            <div className='middle-text'>Make today Count.</div>
+            <div className='middle-text'>Make Today Count.</div>
             <div className='bottom-text'>Keep track of what matters, one task at a time.</div>
           </div>
           <Cardboard />
@@ -25,7 +25,7 @@ export function TodayPage({tasks,setTasks}) {
       </div>
       <Progress tasks={tasks} setTasks={setTasks} />
       <div className='fw-bold fs-2 my-4'>
-        Todays tasks
+        Today's tasks
       </div>
       <Tasks tasks={tasks} setTasks={setTasks} />
     </section>
