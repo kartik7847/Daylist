@@ -1,5 +1,11 @@
+import { useEffect,useRef } from 'react';
+import './tasks.css'
 import { useState } from 'react';
 export function Tasks({tasks,setTasks}){
+  const inputRef = useRef(null);
+  useEffect(() => {
+    inputRef.current.focus();
+  },[]);
   const [task,setTask] = useState('');
   function saveTask(e){
     setTask(e.target.value);
@@ -12,24 +18,40 @@ export function Tasks({tasks,setTasks}){
       setTasks(prev => [...prev,{task: trimmedTask,status: false,id: crypto.randomUUID()}]);
     }
     setTask('');
+    inputRef.current.focus();
   }
   function removeTask(id){
-    const filtered = tasks.filter(task => task.id != id);
-    setTasks(filtered);
+    setTasks(prev => prev.filter(task => task.id !== id));
   }
-  function taskStatus(id,e){
+  function taskStatus(id){
     setTasks(prev => 
       prev.map(task => 
         task.id === id 
-        ? {...task,status: e.target.checked }
+        ? {...task,status: !task.status }
         : task
       )
     )
   }
+  const [filter,setFilter] = useState('all');
+  const visibleTasks = tasks.filter(task => {
+    if(filter === 'all'){
+        return true;
+    }
+    if(filter === 'active'){
+      return !task.status;
+    }
+      return task.status;
+  });
   return (
     <>
+      <div className='box'>
+        <button onClick={() => setFilter('all')} className={filter === 'all' ? 'tab-selected tab' : 'tab'}>ALL</button>
+        <button onClick={() => setFilter('active')} className={filter === 'active' ? 'tab-selected tab' : 'tab'}>Active</button>
+        <button onClick={() => setFilter('done')} className={filter === 'done' ? 'tab-selected tab' : 'tab'}>Done</button>
+      </div>
       <section className='add-task-container'>
         <input 
+          ref={inputRef}
           onChange={saveTask}
           value={task}
           placeholder='Add a new task...' 
@@ -41,12 +63,16 @@ export function Tasks({tasks,setTasks}){
         </button>
       </section>
       <section className='tasks-container'>
-        { tasks.length === 0 ? (<span className='text-center my-auto'>No tasks here yet. Add one to get started.</span>) : tasks.map(task => (
+        {tasks.length === 0 ? (
+          <span className='text-center my-auto'>No tasks here yet. Add one to get started.</span>
+        ) : visibleTasks.length === 0 ? (
+          <span className='text-center my-auto'>No tasks match this filter.</span>
+        ) : visibleTasks.map(task => (
         <div key={task.id} className='task-row'>
           <input 
             checked={task.status}
-            onChange={(e) => {
-              taskStatus(task.id,e);
+            onChange={() => {
+              taskStatus(task.id);
             }}
             className='form-check-input' 
             type="checkbox" 
