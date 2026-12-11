@@ -20,6 +20,9 @@ export function Tasks({tasks,setTasks}){
     setTask('');
     inputRef.current.focus();
   }
+  function handleEvent(e){
+    if(e.key === 'Enter' && task.trim() !== '') addTask();
+  }
   function removeTask(id){
     setTasks(prev => prev.filter(task => task.id !== id));
   }
@@ -52,6 +55,7 @@ export function Tasks({tasks,setTasks}){
       <section className='add-task-container'>
         <input 
           ref={inputRef}
+          onKeyDown={handleEvent}
           onChange={saveTask}
           value={task}
           placeholder='Add a new task...' 
