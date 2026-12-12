@@ -24,7 +24,7 @@
   transition: 0.3s;
 }
 .add-btn:hover{
-  background-color: #602fbb;;
+  background-color: #602fbb;
 }
 .add-btn:active{
   transform: scale(0.95)
@@ -57,7 +57,7 @@
   flex: 1;
 }
 .remove{
-  background-color: rgb(213, 0, 0);
+  background-color: #DC3545;
   border: none;
   border-radius: 5px;
   padding: 2px 10px;
@@ -66,10 +66,10 @@
   transition: 0.3s;
 }
 .remove:hover{
-    background-color: rgb(191, 1, 1);
+  background-color: #cd2f3f;;
 }
 .remove:active{
-  transform: scale(0.95)
+  transform: scale(0.95);
 }
 .form-check-input{
   height: 20px;
