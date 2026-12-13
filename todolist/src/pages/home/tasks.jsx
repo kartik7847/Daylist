@@ -12,9 +12,7 @@ export function Tasks({ tasks, setTasks }) {
   }
   function addTask() {
     const trimmedTask = task.trim();
-    if (trimmedTask === '') {
-      alert('Please enter a task before adding!');
-    } else {
+    if (trimmedTask !== ''){
       setTasks(prev => [...prev, { task: trimmedTask, status: false, id: crypto.randomUUID() }]);
     }
     setTask('');
@@ -64,6 +62,7 @@ export function Tasks({ tasks, setTasks }) {
       e.preventDefault();
     }
   }
+  const editInputRef = useRef(null);
   return (
     <>
       <div className='box'>
@@ -111,6 +110,7 @@ export function Tasks({ tasks, setTasks }) {
                 setTaskToDelete(task);
                 setInput(task.task);
                 dialogRef.current.showModal();
+                editInputRef.current.focus();
               }}
               className='edit'>
               <i className="bi bi-three-dots"></i>
@@ -123,6 +123,7 @@ export function Tasks({ tasks, setTasks }) {
             <button onClick={() => dialogRef.current.close()} className='remove'>x</button>
           </div>
           <input
+            ref={editInputRef}
             onKeyDown={(e) => handleEditEvent(e,taskToDelete?.id)}
             onChange={(e) => setInput(e.target.value)}
             value={input}
