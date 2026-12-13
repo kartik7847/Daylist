@@ -1,5 +1,5 @@
-import { Sidebar } from "../layout/Sidebar";
-import { TodayPage } from "../layout/TodayPage";
+import { Sidebar } from "./Sidebar";
+import { TodayPage } from "./TodayPage";
 import { useEffect, useState } from "react";
 export function Homepage() {
   const [tasks, setTasks] = useState(() => {

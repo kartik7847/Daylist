@@ -1,6 +1,6 @@
-import { Cardboard } from '../assets/svg';
-import { Tasks } from '../components/tasks';
-import { Progress } from '../components/progress';
+import { Cardboard } from '../../assets/svg';
+import { Tasks } from './tasks';
+import { Progress } from './progress';
 import  dayjs  from 'dayjs'
 import './TodayPage.css';
 

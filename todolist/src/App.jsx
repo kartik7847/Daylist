@@ -1,4 +1,4 @@
-import { Homepage } from './pages/Homepage'
+import { Homepage } from './pages/home/Homepage'
 import './App.css'
 
 function App() {
