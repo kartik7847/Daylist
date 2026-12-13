@@ -12,9 +12,7 @@ export function Tasks({ tasks, setTasks }) {
   }
   function addTask() {
     const trimmedTask = task.trim();
-    if (trimmedTask === '') {
-      alert('Please enter a task before adding!');
-    } else {
+    if (trimmedTask !== ''){
       setTasks(prev => [...prev, { task: trimmedTask, status: false, id: crypto.randomUUID() }]);
     }
     setTask('');
