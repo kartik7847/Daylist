@@ -1,6 +1,6 @@
-export function TaskRow({ task, onToggle, onEdit }) {
+export function TaskRow({ task, onToggle, onEdit, isLast }) {
   return (
-    <div className='task-row'>
+    <div className={`task-row${isLast ? ' last-task-row' : ''}`}>
       <input
         checked={task.status}
         onChange={onToggle}

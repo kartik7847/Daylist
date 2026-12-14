@@ -28,13 +28,14 @@ export function TasksList({ tasks, setTasks, filter, input, setInput }) {
   return (
     <section className='tasks-container'>
       {tasks.length === 0 ? (
-        <span className='text-center my-auto'>Add one task to get started.</span>
+        <span className='d-flex align-items-center justify-content-center' style={{height:'200px'}}>Add one task to get started.</span>
       ) : visibleTasks.length === 0 ? (
         <span className='text-center my-auto'>No tasks match this filter.</span>
-      ) : visibleTasks.map(task => (
+      ) : visibleTasks.map((task, index) => (
         <TaskRow
           key={task.id}
           task={task}
+          isLast={index === visibleTasks.length - 1}
           onToggle={() => taskStatus(task.id)}
           onEdit={() => {
             setTaskToDelete(task);
