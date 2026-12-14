@@ -1,5 +1,5 @@
-
 export function FilterButton({setFilter,filter}){
+  
   return(
     <div className='box'>
         <button onClick={() => setFilter('all')} className={filter === 'all' ? 'tab-selected tab' : 'tab'}>ALL</button>

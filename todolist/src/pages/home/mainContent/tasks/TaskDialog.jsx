@@ -1,4 +1,3 @@
-
 export function TaskDialog({ dialogRef, editInputRef, input, setInput, setTasks, taskToDelete }) {
   function saveEditTask(id) {
     if (input.trim() !== '') {

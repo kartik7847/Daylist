@@ -1,4 +1,4 @@
-import { Sidebar } from "./Sidebar";
+import { Sidebar } from "../../components/sidebar/Sidebar";
 import { TodayPage } from "./mainContent/TodayPage";
 import { useEffect, useState } from "react";
 export function Homepage() {
