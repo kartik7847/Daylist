@@ -44,9 +44,6 @@
   transition: 0.3s;
   font-size: 1rem;
 }
-.today-task{
-  flex: 1;
-}
 @media (max-width: 980px){
   .sidebar{
     height: auto;
