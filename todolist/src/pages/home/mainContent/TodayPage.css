@@ -36,12 +36,14 @@
 .top-text{
   color: #693BB8;
   font-weight: bold;
+  font-size: clamp(0.6rem,3vw,1rem);
 }
 .middle-text{
   font-size: clamp(1.5rem,5vw,2.5rem);
   font-weight: 1000;
 }
 .bottom-text{
+  font-size: clamp(0.6rem,3vw,1rem);
   color: #665A75;
 }
 .cardboard-svg{
