@@ -1,8 +1,11 @@
 import { useState, useRef } from "react";
 import { TaskDialog } from "./TaskDialog";
 import { TaskRow } from "./TaskRow";
+import { useContext } from "react";
+import { TasksContext } from "../../TasksContext";
 
-export function TasksList({ tasks, setTasks, filter, input, setInput }) {
+export function TasksList({filter, input, setInput }) {
+  const {tasks,setTasks} = useContext(TasksContext);
   const visibleTasks = tasks.filter(task => {
     if (filter === 'all') {
       return true;
@@ -30,7 +33,7 @@ export function TasksList({ tasks, setTasks, filter, input, setInput }) {
       {tasks.length === 0 ? (
         <span className='d-flex align-items-center justify-content-center' style={{height:'200px'}}>Add one task to get started.</span>
       ) : visibleTasks.length === 0 ? (
-        <span className='text-center my-auto'>No tasks match this filter.</span>
+        <span style={{height:'200px',display:'flex',justifyContent:'center',alignItems:'center'}}>No tasks match this filter.</span>
       ) : visibleTasks.map((task, index) => (
         <TaskRow
           key={task.id}

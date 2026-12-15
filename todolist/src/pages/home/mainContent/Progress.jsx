@@ -1,4 +1,8 @@
-export function Progress({tasks}){
+import { useContext } from "react";
+import { TasksContext } from "../TasksContext";
+
+export function Progress(){
+  const {tasks} = useContext(TasksContext);
   const leftTask = tasks.reduce((acc,task) => {
     return task.status ? acc + 1 : acc;
   },0)

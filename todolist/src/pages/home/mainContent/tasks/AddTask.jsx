@@ -1,6 +1,9 @@
+import { useContext } from "react";
+import { TasksContext } from "../../TasksContext";
 import { useEffect,useRef } from "react";
 
-export function AddTask({task,setTask,setTasks}){
+export function AddTask({task,setTask}){
+  const { setTasks } = useContext(TasksContext);
   const inputRef = useRef(null);
     useEffect(() => {
       inputRef.current.focus();

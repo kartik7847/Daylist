@@ -1,5 +1,8 @@
+import { useContext } from 'react';
+import { TasksContext } from '../../pages/home/TasksContext';
 import './Sidebar.css';
-export function Sidebar({ tasks }) {
+export function Sidebar() {
+  const { tasks } = useContext(TasksContext);
   return (
     <div className='sidebar'>
       <div className="top-section">
