@@ -1,6 +1,13 @@
-import { Sidebar } from "../../components/sidebar/Sidebar"
+import AddSlot from "./add-slot/addSlot"
+import PageHeader from "./Page-header/PageHeader"
+import Slot from "./slots/slots"
+
 export function Schedule(){
   return (
-    <Sidebar  />
+    <div className="main-content">
+      <PageHeader />
+      <AddSlot />
+      <Slot />
+    </div>
   )
 }

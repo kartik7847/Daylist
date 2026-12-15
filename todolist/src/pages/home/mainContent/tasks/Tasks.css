@@ -5,6 +5,7 @@
   border-radius: 15px;
   padding: 8px;
   gap: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
 }
 .form-control{
   border: none;
@@ -41,6 +42,7 @@
   display: flex;
   flex-direction: column;
   font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
 }
 .task-row{
   display: flex;
@@ -113,6 +115,7 @@ dialog{
   border: 1px solid #E9E1EF;
   border-radius: 10px;
   width: 350px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
 }
 dialog::backdrop{
   background-color: #E4D5FC;
@@ -147,11 +150,20 @@ dialog::backdrop{
 .save-btn:hover{
   background-color: #4f19b3;
 }
+.schedule-time{
+  color: #602fbb;
+}
+.schedule{
+  color: #2D223B;
+  font-weight: 500;
+}
 .edit{
   border: none;
   background-color: transparent;
   transition: 0.3s;
   border-radius: 6px;
+  height: 41px;
+  width: 41px;
 }
 .edit:hover{
   background-color: #f3ecfd;

@@ -1,15 +1,12 @@
-.today-page{
-  background-color: #FCFAFE;
-  padding: 20px 40px;
+.main-content{
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 16px;
   min-height: 100vh;
   color: #2D223B;
 }
-.contain{
-  max-width: 900px;
-  margin-right: auto;
-  margin-left: auto;
-}
-.today-page .top-section{
+.main-content .top-section{
   display: flex;
   justify-content: space-between;
 }
@@ -33,18 +30,19 @@
   align-items: center;
   padding: 0 30px;
   min-height: 200px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
 }
 .top-text{
   color: #693BB8;
   font-weight: bold;
-  font-size: clamp(0.6rem,5vw,1rem);
+  font-size: clamp(0.6rem,3vw,1rem);
 }
 .middle-text{
-  font-size: clamp(1.7rem,5vw,2.5rem);
+  font-size: clamp(1.7rem,3vw,2.5rem);
   font-weight: 1000;
 }
 .bottom-text{
-  font-size: clamp(0.6rem,5vw,1rem);
+  font-size: clamp(0.6rem,3vw,1rem);
   color: #665A75;
 }
 .cardboard-svg{
@@ -60,6 +58,7 @@
   border-radius: 15px;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
 }
 .progress-container-left{
   display: flex;

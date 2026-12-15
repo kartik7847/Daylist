@@ -44,8 +44,19 @@
   transition: 0.3s;
   font-size: 1rem;
 }
-@media (max-width: 980px){
+.sidebar .active{
+  background-color: #E4D5FC;
+  color: #7448C7;
+}
+.sidebar .btn:hover{
+  background-color: #F0E7FF;
+}
+.sidebar .active:hover{
+  background-color: #E4D5FC;
+}
+@media (max-width: 1050px){
   .sidebar{
+    min-height: auto;
     height: auto;
     gap: 20px;
     padding: 10px 10px;

@@ -1,0 +1,52 @@
+.add-slot-container {
+  background-color: white;
+  margin: 30px 0;
+  font-weight: bold;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e9e1ef;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+.add-slot-container label {
+  font-size: 0.9rem;
+}
+.add-time-slot-form {
+  width: 100%;
+}
+.add-time-slot-form input {
+  width: 100%;
+  border: 1px solid #cfc2da;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.add-time-slot-form input::placeholder {
+  font-size: 0.9rem;
+}
+.timing {
+  width: 100%;
+}
+.timing input {
+  width: 100%;
+  border: 1px solid #cfc2da;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.add-slot-container button {
+  border: none;
+  width: 100%;
+  margin-top: 30px;
+  padding: 10px;
+  font-weight: bold;
+  color: white;
+  background-color: #7448c7;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.add-slot-container button:hover{
+  background-color: #673eb3;
+}
+.add-slot-container input:focus{
+  outline: 2px solid #7448c7;
+}

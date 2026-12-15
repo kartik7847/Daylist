@@ -5,12 +5,10 @@ import './TodayPage.css';
 
 export function TodayPage() {
   return (
-    <div className="today-page">
-      <section className='contain'>
+    <div className="main-content">
         <TopContainer />
         <Progress />
         <Tasks />
-      </section>
     </div>
   )
 }

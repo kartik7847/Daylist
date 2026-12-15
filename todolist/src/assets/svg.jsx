@@ -50,3 +50,34 @@ export function Cardboard() {
             </svg>
       )
 }
+export function TimetableArt() {
+      return (
+            <svg aria-hidden="true" viewBox="0 0 350 206" fill="none" className="absolute right-0 top-0 h-full w-[350px] max-w-[44%] max-sm:hidden time-table-art">
+                  <circle cx="210" cy="102" r="82" fill="#D8C8FA" fillOpacity=".62" />
+                  <circle cx="210" cy="102" r="98" stroke="#F8F4FF" strokeOpacity=".8" />
+                  <path d="M91 151c37 20 108 21 166-7 42-20 57-48 39-66" stroke="#A78AE7" strokeWidth="1.3" strokeDasharray="4 5" strokeLinecap="round" />
+                  <g transform="rotate(-5 204 106)">
+                        <rect x="132" y="46" width="139" height="119" rx="16" fill="#B49AEF" fillOpacity=".65" />
+                        <rect x="123" y="38" width="139" height="119" rx="16" fill="#FCFAFF" stroke="#A78AE7" strokeWidth="1.5" />
+                        <path d="M123 71h139" stroke="#D8C8F4" strokeWidth="1.5" />
+                        <path d="M153 31v18M232 31v18" stroke="#8057D0" strokeWidth="6" strokeLinecap="round" />
+                        <circle cx="144" cy="55" r="3" fill="#9B78E1" />
+                        <circle cx="156" cy="55" r="3" fill="#9B78E1" />
+                        <circle cx="168" cy="55" r="3" fill="#9B78E1" />
+                        <path d="M144 92h26M144 113h26M144 134h26" stroke="#BBA7E6" strokeWidth="3" strokeLinecap="round" />
+                        <rect x="181" y="82" width="61" height="18" rx="7" fill="#E9DFFF" />
+                        <rect x="181" y="104" width="44" height="18" rx="7" fill="#DDF3EA" />
+                        <rect x="181" y="126" width="54" height="18" rx="7" fill="#FBEACF" />
+                  </g>
+                  <g>
+                        <circle cx="113" cy="120" r="38" fill="#FFFFFF" stroke="#8D68D9" strokeWidth="2" />
+                        <circle cx="113" cy="120" r="31" fill="#F2EBFF" />
+                        <path d="M113 99v22l14 8" stroke="#7144C2" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+                        <circle cx="113" cy="120" r="3.5" fill="#7144C2" />
+                  </g>
+                  <path d="M289 39c1 11 6 16 17 17-11 1-16 6-17 17-1-11-6-16-17-17 11-1 16-6 17-17Z" fill="#FFF3BE" stroke="#A9824E" strokeWidth="1.2" />
+                  <path d="M91 48v13m-6.5-6.5h13" stroke="#956DE6" strokeWidth="1.5" strokeLinecap="round" />
+                  <circle cx="302" cy="126" r="3" fill="#AC8BEF" />
+            </svg>
+      )
+}
