@@ -1,30 +1,56 @@
+import { useState } from 'react';
 import './addSlot.css';
 
-const AddSlot = () => {
-  return(
+const AddSlot = ({ setSchedule }) => {
+  const [scheduleInput, setScheduleInput] = useState({
+    task: '',
+    startTime: '00:00',
+    endTime: '00:00'
+  });
+  function saveScheduleInput(e) {
+    setScheduleInput(prev => ({ ...prev, [e.target.name]: e.target.value }))
+  }
+  function saveSchedule() {
+    const trimmedInput = scheduleInput.task.trim();
+    if (trimmedInput !== '') {
+      setSchedule(prev => [...prev, { ...scheduleInput, id: crypto.randomUUID() }]);
+    }
+  }
+
+  return (
     <form className='add-slot-container'>
       <h5 className='fw-bold mb-3'>Add a time slot</h5>
       <label className='add-time-slot-form'>
         Task name
-        <br/>
-        <input 
+        <br />
+        <input
+          onChange={(e) => saveScheduleInput(e)}
+          name='task'
+          value={scheduleInput.task}
           placeholder='What are you planning ?'
           required
         />
       </label>
       <div className='d-flex gap-5'>
         <label className='timing'>
-          Start time <br/>
-          <input 
-            type="time"/>
+          Start time <br />
+          <input
+            onChange={(e) => saveScheduleInput(e)}
+            name='startTime'
+            value={scheduleInput.startTime}
+            type="time" />
         </label>
         <label className='timing'>
-          End time <br/>
-          <input 
-            type="time"/>
+          End time <br />
+          <input
+            onChange={(e) => saveScheduleInput(e)}
+            name='endTime'
+            value={scheduleInput.endTime}
+            type="time" />
         </label>
       </div>
       <button
+        onClick={saveSchedule}
         type='button'
       >
         + Add to timetable
