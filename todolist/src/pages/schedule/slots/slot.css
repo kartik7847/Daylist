@@ -9,18 +9,19 @@
 }
 .schedule-row{
   display: flex;
+  align-items: center;
   justify-content: space-between;
   background-color: #fcfafe;
   border: 1px solid #e9e1ef;
-  padding: 10px 20px;
+  padding: 20px;
   border-radius: 10px;
   margin-bottom: 10px;
 }
 .schedule-row:last-child{
-  padding-bottom: 0;
+  margin-bottom: 0;
 }
 .schedule{
-  font-size: 0.9rem;
+  font-size: 1.1rem;
 }
 .edit-schedule{
   border: none;

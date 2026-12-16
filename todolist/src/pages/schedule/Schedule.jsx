@@ -1,10 +1,9 @@
 import AddSlot from "./add-slot/addSlot"
 import PageHeader from "./Page-header/PageHeader"
 import Slot from "./slots/slots"
-import { useState } from "react"
-
+import { useLocalStorage } from "../../utils/saveToStorage";
 export function Schedule(){
-  const [schedule,setSchedule] = useState([]);
+  const [schedule,setSchedule] = useLocalStorage('schedule',[]);
   return (
     <div className="main-content">
       <PageHeader />

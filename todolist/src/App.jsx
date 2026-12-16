@@ -2,18 +2,12 @@ import { Route, Routes } from 'react-router';
 import { Homepage } from './pages/home/Homepage'
 import { Schedule } from './pages/schedule/Schedule';
 import { Sidebar } from './Layout/Sidebar';
-import { useEffect, useState } from "react";
+import { useLocalStorage } from './utils/saveToStorage';
 import { TasksContext } from './pages/home/TasksContext';
 import './App.css'
 
 function App() {
-  const [tasks, setTasks] = useState(() => {
-    const saved = localStorage.getItem('tasks');
-    return saved ? JSON.parse(saved) : [];
-  });
-  useEffect(() => {
-    localStorage.setItem('tasks', JSON.stringify(tasks));
-  }, [tasks]);
+  const [tasks, setTasks] = useLocalStorage('task',[]);
   return (
     <TasksContext.Provider value={{ tasks, setTasks }}>
       <Routes> 
