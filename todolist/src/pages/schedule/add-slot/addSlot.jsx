@@ -10,15 +10,14 @@ const AddSlot = ({ setSchedule }) => {
   function saveScheduleInput(e) {
     setScheduleInput(prev => ({ ...prev, [e.target.name]: e.target.value }))
   }
-  function saveSchedule() {
-    const trimmedInput = scheduleInput.task.trim();
-    if (trimmedInput !== '') {
-      setSchedule(prev => [...prev, { ...scheduleInput, id: crypto.randomUUID() }]);
-    }
+  function saveSchedule(e) {
+    e.preventDefault();
+    if (scheduleInput.task.trim() === '') return;
+    setSchedule(prev => [...prev, { ...scheduleInput, id: crypto.randomUUID() }]);
   }
 
   return (
-    <form className='add-slot-container'>
+    <form onSubmit={saveSchedule} className='add-slot-container'>
       <h5 className='fw-bold mb-3'>Add a time slot</h5>
       <label className='add-time-slot-form'>
         Task name
@@ -50,8 +49,7 @@ const AddSlot = ({ setSchedule }) => {
         </label>
       </div>
       <button
-        onClick={saveSchedule}
-        type='button'
+        type='submit'
       >
         + Add to timetable
       </button>
