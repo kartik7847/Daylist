@@ -14,6 +14,31 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      (function () {
+        var redirect = sessionStorage.getItem('daylist_spa_redirect');
+
+        if (redirect) {
+          sessionStorage.removeItem('daylist_spa_redirect');
+
+          try {
+            var redirectUrl = new URL(redirect);
+            if (
+              redirectUrl.origin === window.location.origin &&
+              redirectUrl.pathname.startsWith('/Daylist/')
+            ) {
+              window.history.replaceState(
+                null,
+                '',
+                redirectUrl.pathname + redirectUrl.search + redirectUrl.hash,
+              );
+            }
+          } catch {
+            sessionStorage.removeItem('daylist_spa_redirect');
+          }
+        }
+      })();
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
