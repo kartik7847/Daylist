@@ -1,3 +1,5 @@
+import '../../.././dialog.css'
+
 export function TaskDialog({ dialogRef, editInputRef, input, setInput, setTasks, taskToDelete }) {
   function saveEditTask(e,id) {
     e.preventDefault();
@@ -32,7 +34,6 @@ export function TaskDialog({ dialogRef, editInputRef, input, setInput, setTasks,
           <button type="submit" className='save-btn'>Save changes</button>
         </div>
       </form>
-
     </dialog>
   )
 }

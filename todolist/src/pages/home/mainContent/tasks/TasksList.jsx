@@ -4,8 +4,9 @@ import { TaskRow } from "./TaskRow";
 import { useContext } from "react";
 import { TasksContext } from "../../TasksContext";
 
-export function TasksList({filter, input, setInput }) {
+export function TasksList({filter}) {
   const {tasks,setTasks} = useContext(TasksContext);
+  const [input, setInput] = useState('');
   const visibleTasks = tasks.filter(task => {
     if (filter === 'all') {
       return true;

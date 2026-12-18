@@ -110,46 +110,6 @@
 .tab-selected{
   background-color: white;
 }
-dialog{
-  margin: auto;
-  border: 1px solid #E9E1EF;
-  border-radius: 10px;
-  width: 350px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
-}
-dialog::backdrop{
-  background-color: #E4D5FC;
-  opacity: 0.2;
-}
-.dialog-form{
-  border: 1px solid #cfc2da;
-}
-.delete-btn{
-  background-color: transparent;
-  border: none;
-  font-size: 0.9rem;
-  color: rgb(185, 29, 29);
-  font-weight: bold;
-  padding: 10px 5px;
-  border-radius: 8px;
-  transition: 0.3s;
-}
-.delete-btn:hover{
-  background-color: rgba(222, 21, 21, 0.102);
-}
-.save-btn{
-  border: none;
-  background-color: #602fbb;
-  color: white;
-  font-weight: bold;
-  border-radius: 8px;
-  padding: 2px 10px;
-  font-size: 0.9rem;
-  transition: 0.3s;
-}
-.save-btn:hover{
-  background-color: #4f19b3;
-}
 .schedule-time{
   color: #602fbb;
 }

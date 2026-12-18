@@ -4,7 +4,7 @@ import { Outlet,NavLink } from 'react-router';
 import './Sidebar.css';
 
 export function Sidebar() {
-  const { tasks } = useContext(TasksContext);
+  const { tasks,schedule } = useContext(TasksContext);
   return (
     <>
       <div className='sidebar'>
@@ -29,7 +29,7 @@ export function Sidebar() {
           >
             <i className='bi bi-calendar'></i>
             <span>Schedule</span>
-            <span className='ms-auto'>0</span>
+            <span className='ms-auto'>{schedule.length}</span>
           </NavLink>
         </div>
       </div>

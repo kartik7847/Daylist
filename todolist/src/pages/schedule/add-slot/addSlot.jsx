@@ -5,7 +5,8 @@ const AddSlot = ({ setSchedule }) => {
   const [scheduleInput, setScheduleInput] = useState({
     task: '',
     startTime: '00:00',
-    endTime: '00:00'
+    endTime: '00:00',
+    status: false
   });
   function saveScheduleInput(e) {
     setScheduleInput(prev => ({ ...prev, [e.target.name]: e.target.value }))
@@ -13,7 +14,7 @@ const AddSlot = ({ setSchedule }) => {
   function saveSchedule(e) {
     e.preventDefault();
     if (scheduleInput.task.trim() === '') return;
-    setSchedule(prev => [...prev, { ...scheduleInput, id: crypto.randomUUID() }]);
+    setSchedule(prev => [...prev, { ...scheduleInput, id: crypto.randomUUID() ,status: false }]);
   }
 
   return (

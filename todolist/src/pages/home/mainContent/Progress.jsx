@@ -22,6 +22,7 @@ export function Progress(){
               className="progress-bar"
               style={{
                 width: `${progress}%`,
+                transition: '1s',
                 backgroundColor: "#7448C7"
               }}
             >
